@@ -1,4 +1,3 @@
-# Basic Calculator Using Tkinter
 ## 1. Creating the buttons on the grid.
 First, I had a layout of where I wanted my buttons to be, then created the buttons with no code inside.
 ![image](https://user-images.githubusercontent.com/12679507/173670918-e27ecfae-edfd-47ca-9db1-77649289b80e.png)
