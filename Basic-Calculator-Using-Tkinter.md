@@ -22,7 +22,7 @@ Button(window, text="9",height=1, width=7).grid(row=2,column=2)
 Button(window, text="Clear",height=1, width=7).grid(row=1,column=3)
 ```
 ## 2. Creating the entry box.
-Next, I created the entry box and created a StringVar() to put inside the entry box.
+Next, I created the entry box and created a `StringVar()` to put inside the entry box.
 ```
 equation = StringVar()
 # Entry Box
@@ -38,7 +38,7 @@ def number_clicked(num):
     expression = expression + str(num)
     equation.set(expression)
 ```
-For the "equal" button, I created a function that uses the function eval(). I also used "try:" and "except:" to make the calculator show "error" when something goes wrong.
+For the "equal" button, I created a function that uses the function `eval()`. I also used `try:` and `except:` to make the calculator show "error" when something goes wrong.
 ```
 def equal():
     global expression
@@ -51,7 +51,7 @@ def equal():
         equation.set("error")
         expression = ""
 ```
-For the "clear" button, I created a function to clear everything in the variable "equation" and the variable "expression".
+For the "clear" button, I created a function to clear everything in the variable `equation` and the variable `expression`.
 ```
 def clear():
     global expression
