@@ -145,7 +145,7 @@ def clear():
     fill = None
 ```
 
-## 5. Entire Code
+## 6. Entire Code
 ```
 from tkinter import *
 from tkinter import colorchooser
