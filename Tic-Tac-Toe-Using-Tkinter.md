@@ -1,4 +1,4 @@
-## 1. Setting Up the Buttons
+# 1. Setting Up the Buttons
 First, I set up all the buttons and placed them using the `.grid()` function. 
 ```
 font = ('Helvetica',20,'bold')
@@ -21,7 +21,7 @@ S.grid(row=2,column=1)
 SE = Button(Game, text=' ', width=4, height=2, font = font)
 SE.grid(row=2,column=2)
 ```
-## 2. Creating the `mark()` Function
+# 2. Creating the `mark()` Function
 This is the function that runs when we press a button. First, we need to have a variable `turn` and set it to `0`. When we run the `mark()` function, we want it to place an "X" or "O" on the board depending on whose turn is it. 
 
 We also need a variable `game` which will be set to `True`. This variable will be set to `False` once the game is over, and the `mark()` function would prevent placing marks any further. 
@@ -63,7 +63,7 @@ But what if the game ends in a draw? The `winner_check()` function only checks f
         messagebox.showinfo('showinfo','The match was a Draw')
         game = False
 ```
-## 3. Creating the `winner_check()` Function
+# 3. Creating the `winner_check()` Function
 First, we need to create a list with all the possible winning outcomes.
 ```
 winner = [[0,1,2], [3,4,5], [6,7,8], [0,3,6], [1,4,7], [2,5,8],
@@ -79,7 +79,7 @@ def winner_check(player):
             messagebox.showinfo('showinfo',string)
             game = False
 ```
-## 4. Extra: Creating the "New Game" Button
+# 4. Extra: Creating the "New Game" Button
 First, we need to create a button that says "New Game".
 ```
 Button(Game, text='New Game', command=new_game).grid(row=3, column=1)
@@ -98,7 +98,7 @@ def new_game():
     for b in buttons:
         b['text'] = ' '
 ```
-## 5. Entire Code
+# 5. Entire Code
 ```
 from tkinter import *
 from tkinter import messagebox
