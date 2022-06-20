@@ -1,4 +1,4 @@
-## 1. Creating the buttons on the grid.
+# 1. Creating the buttons on the grid.
 First, I had a layout of where I wanted my buttons to be, then created the buttons with no code inside.
 ![image](https://user-images.githubusercontent.com/12679507/173670918-e27ecfae-edfd-47ca-9db1-77649289b80e.png)
 ```
@@ -21,14 +21,14 @@ Button(window, text="8",height=1, width=7).grid(row=2,column=1)
 Button(window, text="9",height=1, width=7).grid(row=2,column=2)
 Button(window, text="Clear",height=1, width=7).grid(row=1,column=3)
 ```
-## 2. Creating the entry box.
+# 2. Creating the entry box.
 Next, I created the entry box and created a `StringVar()` to put inside the entry box.
 ```
 equation = StringVar()
 # Entry Box
 Entry(window, textvariable=equation).grid(columnspan=3, ipadx=25, row=1)
 ```
-## 3. Code for the buttons.
+# 3. Code for the buttons.
 For the numbers, operations, and decimal, I used the same function. For all of these buttons, we are adding a string to the end of the string so far in the entry box. So I first created an empty string.
 ```
 expression = ''
@@ -58,7 +58,7 @@ def clear():
     expression = ""
     equation.set("")
 ```
-## 4. Entire Code
+# 4. Entire Code
 ```
 from tkinter import *
 window = Tk()
